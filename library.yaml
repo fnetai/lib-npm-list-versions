@@ -1,0 +1,8 @@
+name: lib-list-npm-versions
+bundleName: FLOWNET_LIST_NPM_VERSIONS
+form: false
+dependencies:
+  - package: shelljs
+    version: ^0.8
+  - package: semver
+    version: ^7.5

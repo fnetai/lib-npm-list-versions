@@ -1,0 +1,7 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@flownet/lib-list-npm-versions"
+        version: 0.1.2
