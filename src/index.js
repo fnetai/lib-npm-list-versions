@@ -1,7 +1,11 @@
 import shell from "shelljs";
 import semver from "semver";
 
-export default async ({ name, groupBy = {} }) => {
+export default async ({ name, groupBy = {
+    major: false,
+    minor: false,
+    patch: false
+} }) => {
 
     if (!name) throw new Error('name is required.');
 
