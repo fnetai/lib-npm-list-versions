@@ -12,7 +12,8 @@ export default async ({ name, groupBy = {
     const execution = shell.exec(`npm view ${name} versions --json`, { silent: true });
     if (execution.code !== 0) throw new Error(execution.stderr);
 
-    const versions = JSON.parse(execution.stdout).reverse();
+    const parsed = JSON.parse(execution.stdout);
+    const versions = Array.isArray(parsed) ? parsed.reverse() : [parsed];
 
     if (groupBy.major || groupBy.minor || groupBy.patch) {
         return groupVersions(versions, groupBy);

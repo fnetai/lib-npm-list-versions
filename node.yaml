@@ -6,3 +6,31 @@ dependencies:
     version: ^0.8
   - package: semver
     version: ^7.5
+inputs:
+  - name: name
+    type: string
+    required: true
+    describe: |
+      The name of the package to list versions for.
+    alias: n
+  - name: groupBy.major
+    type: boolean
+    required: false
+    default: false
+    describe: |
+      Group the versions by major version.
+    alias: bymajor
+  - name: groupBy.minor
+    type: boolean
+    required: false
+    default: false
+    describe: |
+      Group the versions by minor version.
+    alias: byminor
+  - name: groupBy.patch
+    type: boolean
+    required: false
+    default: false
+    describe: |
+      Group the versions by patch version.
+    alias: bypatch
