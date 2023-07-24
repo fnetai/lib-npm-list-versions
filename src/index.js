@@ -29,13 +29,13 @@ function groupVersions(versions, groupBy) {
     versions.forEach(version => {
         let pattern;
         if (groupBy.major) {
-            pattern = `${semver.major(version)}.x.x`;
+            pattern = `${semver.major(version)}`;
         } else if (groupBy.minor) {
-            pattern = `${semver.major(version)}.${semver.minor(version)}.x`;
+            pattern = `${semver.major(version)}.${semver.minor(version)}`;
         } else {
             pattern = version;
         }
-
+        
         if (!grouped[pattern]) {
             grouped[pattern] = [];
         }

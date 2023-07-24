@@ -7,4 +7,4 @@ targets:
           name: flownet-list-npm-versions
           enabled: true
         name: "@flownet/lib-list-npm-versions"
-        version: 0.1.10
+        version: 0.1.11

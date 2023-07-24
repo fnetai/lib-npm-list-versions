@@ -9,8 +9,8 @@ The `lib-list-npm-versions` Core Node offers a streamlined approach to fetch and
 1. **Retrieve Package Versions**: At its core, this node interacts with the npm registry to retrieve all available versions for a given package name.
 
 2. **Semver Grouping**: Leverages the Semantic Versioning (Semver) system to categorize versions. Users can choose to group by:
-   - Major versions (e.g., `1.x.x`)
-   - Minor versions (e.g., `1.2.x`)
+   - Major versions (e.g., `1`)
+   - Minor versions (e.g., `1.2`)
    - Patch versions
 
 3. **Error Handling**: Comprehensive error checks ensure that package names are provided and handles any issues encountered during version fetching.
