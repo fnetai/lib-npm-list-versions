@@ -1,3 +1,5 @@
+"use strict";
+
 import shell from "shelljs";
 import semver from "semver";
 
