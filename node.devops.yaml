@@ -7,7 +7,7 @@ targets:
           name: flownet-list-npm-versions
           enabled: true
         name: "@flownet/lib-list-npm-versions"
-        version: 0.1.18
+        version: 0.1.19
   - name: gitlab
     enabled: true
     deploy:
@@ -15,5 +15,5 @@ targets:
         name: lib-list-npm-versions
         branch: staging
     build:
-      id: ea4621b8-dd51-4fc2-bdce-110bfbfae931
-      ts: 1692795780650
+      id: 30e6175f-f3fe-4d41-9d1e-7816924a7b14
+      ts: 1692927526220
