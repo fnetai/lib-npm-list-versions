@@ -7,7 +7,10 @@ targets:
           name: fnet-list-npm-versions
           enabled: true
         name: "@flownet/lib-list-npm-versions"
-        version: 0.1.20
+        version: 0.1.24
+    build:
+      id: ab5ad0f5-ade1-44b9-a877-6e85870dbc63
+      ts: 1694904077286
   - name: gitlab
     enabled: true
     deploy:
@@ -15,5 +18,5 @@ targets:
         name: lib-list-npm-versions
         branch: staging
     build:
-      id: c6652673-41fd-40b0-954d-a58b848f120d
-      ts: 1692967879230
+      id: ab5ad0f5-ade1-44b9-a877-6e85870dbc63
+      ts: 1694904087438

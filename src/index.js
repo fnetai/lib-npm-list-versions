@@ -3,11 +3,15 @@
 import shell from "shelljs";
 import semver from "semver";
 
-export default async ({ name, groupBy = {
-    major: false,
-    minor: false,
-    patch: false
-} }) => {
+export default async ({
+    name,
+    groupBy = {
+        major: false,
+        minor: false,
+        patch: false
+    },
+    prerelease = false
+}) => {
 
     if (!name) throw new Error('name is required.');
 
@@ -15,7 +19,12 @@ export default async ({ name, groupBy = {
     if (execution.code !== 0) throw new Error(execution.stderr);
 
     const parsed = JSON.parse(execution.stdout);
-    const versions = Array.isArray(parsed) ? parsed.reverse() : [parsed];
+    let versions = Array.isArray(parsed) ? parsed : [parsed];
+
+    versions.sort(semver.rcompare);
+
+    if (!prerelease)
+        versions = versions.filter(version => !semver.prerelease(version));
 
     if (groupBy.major || groupBy.minor || groupBy.patch) {
         return groupVersions(versions, groupBy);
@@ -37,7 +46,7 @@ function groupVersions(versions, groupBy) {
         } else {
             pattern = version;
         }
-        
+
         if (!grouped[pattern]) {
             grouped[pattern] = [];
         }
@@ -45,5 +54,19 @@ function groupVersions(versions, groupBy) {
         grouped[pattern].push(version);
     });
 
-    return Object.entries(grouped);
+    const sortedGroups = Object.entries(grouped).sort((a, b) => {
+        const convertToFullSemver = (version) => {
+            const parts = version.split('.');
+            while (parts.length < 3) {
+                parts.push('0');
+            }
+            return parts.join('.');
+        };
+
+        const versionA = convertToFullSemver(a[0]);
+        const versionB = convertToFullSemver(b[0]);
+        return semver.rcompare(versionA, versionB);
+    });
+
+    return sortedGroups;
 }

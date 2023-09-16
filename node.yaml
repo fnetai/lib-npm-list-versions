@@ -34,3 +34,10 @@ inputs:
     describe: |
       Group the versions by patch version.
     alias: bypatch
+  - name: prerelease
+    type: boolean
+    required: false
+    default: false
+    describe: |
+      Include prerelease versions.
+    alias: p
