@@ -1,5 +1,6 @@
 name: lib-list-npm-versions
 features:
+  terser: true
   rollup:
     iife: false
 inputs:
