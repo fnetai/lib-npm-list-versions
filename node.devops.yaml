@@ -7,10 +7,10 @@ targets:
           name: fnet-list-npm-versions
           enabled: true
         name: "@flownet/lib-list-npm-versions"
-        version: 0.1.30
+        version: 0.1.31
     build:
-      id: gw9sLYIsLZjoe5oFujFsXxIt
-      ts: 1696505234278
+      id: ZRq4QzHXoy08YAckkLIb9YLn
+      ts: 1696559278526
   - name: npm
     enabled: true
     deploy:
@@ -19,10 +19,10 @@ targets:
           name: fnet-npm-list-versions
           enabled: true
         name: "@fnet/npm-list-versions"
-        version: 0.1.30
+        version: 0.1.31
     build:
-      id: gw9sLYIsLZjoe5oFujFsXxIt
-      ts: 1696505237140
+      id: ZRq4QzHXoy08YAckkLIb9YLn
+      ts: 1696559280143
   - name: gitlab
     enabled: false
     deploy:
