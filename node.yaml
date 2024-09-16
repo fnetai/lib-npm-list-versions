@@ -1,4 +1,8 @@
 name: lib-list-npm-versions
+
+npm::name: "@flownet/lib-list-npm-versions"
+s::repo.url: https://gitlab.com/fnetai/lib-list-npm-versions.git
+
 features:
   terser: true
   rollup:
