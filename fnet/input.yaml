@@ -1,0 +1,28 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+type: object
+properties:
+  name:
+    type: string
+    description: "The name of the npm package to query for versions."
+  groupBy:
+    type: object
+    properties:
+      major:
+        type: boolean
+        default: false
+        description: "Group versions by major version."
+      minor:
+        type: boolean
+        default: false
+        description: "Group versions by minor version."
+      patch:
+        type: boolean
+        default: false
+        description: "Group versions by patch version."
+    description: "Options for grouping versions."
+  prerelease:
+    type: boolean
+    default: false
+    description: "Include prerelease versions in the results."
+required:
+  - name

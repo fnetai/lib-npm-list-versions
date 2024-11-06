@@ -1,19 +1,18 @@
-# @flownet/lib-list-npm-versions
+# @fnet/npm-list-versions
 
-The @flownet/lib-list-npm-versions project is a software library whose primary function is to fetch and categorize the various versions of a specified Node Package Manager (npm) package. It communicates directly with the npm registry to fetch information about packages.
+This project provides a simple utility to retrieve and manage the version history of a specified npm package. It allows users to efficiently view all versions of a package available on the npm repository, and provides options for grouping these versions based on major, minor, or patch-level changes.
 
-## Overview
-Users simply input the name of the npm package they are interested in, and this code fetches all the versions of the named package from the npm registry. The retrieved data is returned in JSON format and is parsed into an array. Each element of the array represents a specific version of the npm package. 
+## How It Works
 
-## Sorting and Grouping Versions
-The software allows the user to sort and group the versions based on major, minor, or patch semantic versioning categories. More specifically, versions of a package can be ordered in reverse chronological order, also known as *semver.rcompare*. 
+The tool fetches the version list of a specified npm package directly from the npm registry using the `npm view` command. The results are then processed to provide a neat, reverse-sorted list of all available versions. If required, the versions can also be grouped by major, minor, or patch releases to better analyze the release pattern.
 
-The tool can further filter out pre-release versions of the package, based on user preference.
+## Key Features
 
-## Grouping Feature 
-For easy accessibility and usability, the software has a functionality that allows users to group the versions together either by major, minor, or patch updates. If no grouping option is specified, the software will simply return a plain array of versions.
+- **Version Retrieval**: Accesses the full list of versions for a given npm package.
+- **Version Sorting**: Provides versions in descending order for easy analysis.
+- **Pre-release Filtering**: Optionally excludes pre-release versions to focus on stable releases.
+- **Version Grouping**: Groups versions by major, minor, or patch increments to help users track progress at different levels of detail.
 
-## Error Handling
-For robustness, various error checks are implemented throughout the program. It checks if the npm package name provided by the user is valid and if the fetching of versions from npm was successful. If there are any issues, appropriate error messages are thrown. 
+## Conclusion
 
-In essence, @flownet/lib-list-npm-versions serves as a user-friendly tool for retrieving, understanding, and managing information about various npm package versions.
+The `@fnet/npm-list-versions` utility offers a straightforward way to examine and categorize npm package versions, providing clarity and insight into the update history of any selected package. This can be especially helpful for developers seeking to understand version progression or determine compatibility with different versions.
