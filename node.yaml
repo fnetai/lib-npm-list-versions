@@ -7,4 +7,3 @@ input: g::file://./fnet/input.yaml
 
 features:
   app: false
-  iife: false
