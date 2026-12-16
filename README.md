@@ -4,7 +4,7 @@ This project provides a simple utility to retrieve and manage the version histor
 
 ## How It Works
 
-The tool fetches the version list of a specified npm package directly from the npm registry using the `npm view` command. The results are then processed to provide a neat, reverse-sorted list of all available versions. If required, the versions can also be grouped by major, minor, or patch releases to better analyze the release pattern.
+The tool fetches the version list of a specified npm package directly from the npm registry (`https://registry.npmjs.org/<name>`) with `fetch`; it does not need the npm program. The results are then processed to provide a neat, reverse-sorted list of all available versions. If required, the versions can also be grouped by major, minor, or patch releases to better analyze the release pattern.
 
 ## Key Features
 

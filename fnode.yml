@@ -1,7 +1,7 @@
 name: lib-list-npm-versions
 
 ai::name: "@fnet/npm-list-versions"
-s::repo.url: https://gitlab.com/fnetai/lib-list-npm-versions.git
+s::repo.url: https://github.com/fnetai/lib-npm-list-versions.git
 
 input: g::file://./fnet/input.yaml
 
