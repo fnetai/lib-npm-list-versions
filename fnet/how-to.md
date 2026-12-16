@@ -104,4 +104,4 @@ import listVersions from '@fnet/npm-list-versions';
 
 ## Acknowledgements
 
-The `@fnet/npm-list-versions` library uses `shelljs` for executing shell commands and `semver` for version comparison and sorting, making it easier to handle version strings effectively.
+The `@fnet/npm-list-versions` library reads the npm registry with `fetch` and uses `semver` for version comparison and sorting.
