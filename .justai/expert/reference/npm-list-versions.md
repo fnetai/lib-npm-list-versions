@@ -80,9 +80,9 @@ when the registry does not answer OK (an unknown package gives `Not Found`).
 ## Build, test and run
 
 ```sh
-fnode build          # builds .workspace/dist (esm, cjs and the cli)
+fnode build          # builds .workspace/bun/dist (esm, cjs and the cli)
 bun test test        # test/list-versions.test.js
-bun .workspace/dist/cli/esm/index.js --name react
+bun .workspace/bun/dist/cli/esm/index.js --name react
 ```
 
 The test gives `fetch` a made-up registry answer and checks the order, prereleases, both
@@ -96,5 +96,5 @@ The runtime is node (no `runtime:` in `fnode.yml`); a move to bun is step 2 of f
 - **The public registry only.** The URL is `https://registry.npmjs.org`; `.npmrc`, another
   registry and a token are not read, so a private package is `Not Found`.
 - **No cache.** Every call is a request. The CLI caches what `@fnet/npm-pick-versions` answers
-  in `.workspace/.cache/`.
+  in `.workspace/<name>/.cache/`.
 - **Deprecated versions are listed** like the others.
