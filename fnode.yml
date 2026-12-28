@@ -7,3 +7,4 @@ input: g::file://./fnet/input.yaml
 
 features:
   app: false
+  cjs: true
